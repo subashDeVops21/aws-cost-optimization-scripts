@@ -1,7 +1,7 @@
 """Lambda: stop EC2 instances and RDS databases tagged Schedule=office-hours.
 
 Trigger with EventBridge, e.g. cron(30 15 ? * MON-FRI *) = 9:00 PM IST.
-A second rule with ACTION=start in the event can start them in the morning.
+A second rule with {"action": "start"} in the event can start them in the morning.
 """
 import os
 
