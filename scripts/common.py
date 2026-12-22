@@ -42,5 +42,6 @@ def output(rows: list[dict], csv_path: str | None) -> None:
 
 def confirm(message: str) -> bool:
     if not sys.stdin.isatty():
-        return True
+        print(f"{message} -> skipped, no terminal to confirm")
+        return False
     return input(f"{message} [y/N] ").strip().lower() == "y"
